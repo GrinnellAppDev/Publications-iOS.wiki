@@ -2,7 +2,7 @@
 
 ## API
 
-See [docs for Publications API](appdev.grinnell.edu/api/publications/v1/)
+See [docs for Publications API](http://appdev.grinnell.edu/api/publications/v1/)
 
 ## Design Spec
 
